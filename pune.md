@@ -13,17 +13,17 @@
 - Top recommended by friend (Rashi)
 	- Vilas Javdekar (VJ) `44+` | https://javdekars.com/
 	- Rohan Builders `18+`| https://www.rohanbuilders.com
-	- Paranjape 
-	- Goel Ganga developers
+	- Paranjape `35+` | https://www.pscl.in/
+	- Goel Ganga developers `40+ `| https://goelgangadevelopments.com/
 	- Ashiana Housing Ltd `46+` | https://www.ashianahousing.com/ | https://www.magicbricks.com/ashiana-housing-ltd.-buid-4d423530303835
 	- Austin Reality
 	- Kolte patil
 	- kohinoor | https://www.kohinoorpune.com/
 - Premium:
-	- Lodha
+	- Lodha | https://www.lodhagroup.com/all-projects
 	- RGS
 	- ANP
-	- godgrej
+	- godgrej | https://www.godrejproperties.com
 - more:
 	- malhar group
 	- Mihir | https://www.mihirgroup.com
@@ -48,7 +48,8 @@
 	- 2 BHK starting at 713 sqft & 80 L onwards.
 
 ### 🔸Paranjape 
-- ▶️ **Paranjape Trident Tower** | `Wakad`
+- ▶️ **Paranjape Trident Tower** | `hinjewadi phase-1/wakad` ❌
+	 - under blue ridge township
 
 ### 🔸Kohinoor
 - ▶️ **🔸Kohinoor Nova** | `Hinhewadi Phase-1` | ❌ new Launch
@@ -72,9 +73,9 @@
 
 ---
 ### More / local
-- Avoid:
 	- Eon homes `Hinjewadi` ❌
 	- Krishna group - Fairmont `wakad` ❌
+	- Lodha Panache `Hinjewadi`
 	 
 
 
