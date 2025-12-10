@@ -18,7 +18,7 @@
 	- Ashiana Housing Ltd `46+` | https://www.ashianahousing.com/ | https://www.magicbricks.com/ashiana-housing-ltd.-buid-4d423530303835
 	- Austin Reality
 	- Kolte patil
-	- kohinoor
+	- kohinoor | https://www.kohinoorpune.com/
 - Premium:
 	- Lodha
 	- RGS
@@ -51,7 +51,7 @@
 - ▶️ **Paranjape Trident Tower** | `Wakad`
 
 ### 🔸Kohinoor
-- ▶️ **🔸Kohinoor Nova** | `Hinhewadi Phase-1`
+- ▶️ **🔸Kohinoor Nova** | `Hinhewadi Phase-1` | ❌ new Launch
 
 ### 🔸ANP
 - ▶️ **ANP Ultimus** | `wakad bridge`
@@ -65,8 +65,10 @@
 - ▶️ **Mihir Amara** | `wakad`
 
 ### 🔸 Malhar (UC)
-- ▶️ malhar ashiyana | `Hinjewadi`- Laxmi chowk | P52100046049, P52100052593, P52100076601
-	- March 2028
+- ▶️ malhar ashiyana | `Hinjewadi`- Laxmi chowk | ❌
+	- P52100046049, P52100052593, P52100076601
+	- oct 2026 | 2027 | March 2028
+	- price List : https://www.ashianahousing.com/uploads/pdf/malhar-price-list-10-nov-25-1763183512.pdf
 
 ---
 ### More / local
