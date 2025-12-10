@@ -9,13 +9,13 @@
 # B. locality
 ![alt text](image-1.png)
 
-
 # C.1 Builders (promotors)
 - Top recommended by friend (Rashi)
-	- Vilas Javdekar (VJ) 44+ | https://javdekars.com/
-	- Rohan Builders 18+| https://www.rohanbuilders.com
+	- Vilas Javdekar (VJ) `44+` | https://javdekars.com/
+	- Rohan Builders `18+`| https://www.rohanbuilders.com
 	- Paranjape 
 	- Goel Ganga developers
+	- Ashiana Housing Ltd `46+` | https://www.ashianahousing.com/ | https://www.magicbricks.com/ashiana-housing-ltd.-buid-4d423530303835
 	- Austin Reality
 	- Kolte patil
 	- kohinoor
@@ -41,8 +41,9 @@
 ### 🔸Rohan
 - ▶️ **Rohan Viti** | P52100046719 | `wakad`
 	- https://www.magicbricks.com/rohan-viti-wakad-pune-pdpid-4d4235333336303237
-- ▶️ **ROHAN NIDITA** | `Hinjewadi phase-1`
+- ▶️ **ROHAN NIDITA** | P52100050746, P52100078282 | `Hinjewadi phase-1` | Dec 2028
 	- 2 bhk | 758 Sqft from ₹83 Lakh 
+	- https://www.magicbricks.com/rohan-nidita-hinjewadi-pune-pdpid-4d4235343037383631
 - ▶️ **Rohan Harita** | `Tathawade` ❗ 
 	- 2 BHK starting at 713 sqft & 80 L onwards.
 
@@ -63,8 +64,9 @@
 ### 🔸Mihir 
 - ▶️ **Mihir Amara** | `wakad`
 
-### 🔸 Malhar
-- ▶️ malhar ashiyana | `Hinjewadi`- Laxmi chowk 
+### 🔸 Malhar (UC)
+- ▶️ malhar ashiyana | `Hinjewadi`- Laxmi chowk | P52100046049, P52100052593, P52100076601
+	- March 2028
 
 ---
 ### More / local
